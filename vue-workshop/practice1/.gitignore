@@ -1,0 +1,59 @@
+# ==========================
+# Node.js
+# ==========================
+node_modules/
+npm-debug.log
+yarn-error.log
+pnpm-debug.log
+
+# environment files
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs
+*.log
+logs/**/*.log
+
+# coverage
+coverage/
+*.lcov
+
+# build output
+dist/
+build/
+.cache/
+.next/
+out/
+
+# ==========================
+# Docker
+# ==========================
+# Local volumes
+volumes/
+*.pid
+*.seed
+
+# Docker Compose override files
+docker-compose.override.yml
+
+# ==========================
+# macOS / IDE
+# ==========================
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+*.swn
+*.bak
+*.tmp
+
+# ==========================
+# Others
+# ==========================
+*.tgz
+*.zip
+*.tar
+*.tar.gz
